@@ -1,0 +1,13 @@
+*.log
+.env
+secret.env
+__pycache__/
+EOF
+cat > .gitignore << 'EOf'
+*.log
+.env
+secret.env
+__pycache__/
+EOF
+EOF
+
